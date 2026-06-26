@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="script.js"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Atividade Logica JS</title>
+</head>
+
+<body>
+    <header class="titulo">
+        <h1 class="header-title">Lista de exercícios de fixação</h1>
+        <p class="header-subtitle">Resolução da lista de exercícios</p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Exercício 1</h2>
+            <input type="number" id="valor1" placeholder="Primeiro número">
+            <input type="number" id="valor2" placeholder="Segundo número">
+            <button onclick="Validar()">Verificar</button>
+
+            <p id="result">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 2</h2>
+            <input type="number" id="num" placeholder="Primeiro número">
+            <button onclick="Verificar()">Verificar</button>
+
+            <p id="resul">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 3</h2>
+            <input type="number" id="nota1" placeholder="Primeira nota">
+            <input type="number" id="nota2" placeholder="Segunda nota">
+            <button onclick="Media()">Verificar</button>
+
+            <p id="resultado">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 4</h2>
+            <input type="number" id="X" placeholder="Primeiro número">
+            <input type="number" id="Y" placeholder="Segundo número">
+            <input type="number" id="Z" placeholder="Terceiro número">
+            <button onclick="Verifc()">Verificar</button>
+
+            <p id="resu">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 5</h2>
+            <input type="number" id="a" placeholder="Primeiro número">
+            <input type="number" id="b" placeholder="Segundo número">
+            <button onclick="Valid()">Verificar</button>
+
+            <p id="resultados">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 6</h2>
+            <input type="text" id="nome" placeholder="Seu nome">
+            <input type="number" id="not1" placeholder="Primeira nota">
+            <input type="number" id="not2" placeholder="Segunda nota">
+            <input type="number" id="not3" placeholder="Terceira nota">
+            <button onclick="Calc()">Verificar</button>
+
+            <p id="final">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 7</h2>
+            <input type="number" id="nt1" placeholder="Primeira nota">
+            <input type="number" id="nt2" placeholder="Segunda nota">
+            <input type="number" id="nt3" placeholder="Terceira nota">
+            <button onclick="Prova()">Verificar</button>
+
+            <p id="end">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 8</h2>
+            <input type="number" id="numero1" placeholder="Primeiro número">
+            <input type="number" id="numero2" placeholder="Segundo número">
+            <input type="number" id="numero3" placeholder="Terceiro número">
+            <button onclick="Menor()">Verificar</button>
+
+            <p id="men">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 9</h2>
+            <input type="text" id="name" placeholder="Seu nome">
+            <input type="number" id="salario" placeholder="salario">
+            <input type="text" id="categoria" placeholder="Categoria">
+            <button onclick="Categ()">Verificar</button>
+
+            <p id="resolucao">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 10</h2>
+            <input type="number" id="ex10_num" placeholder="número">
+            <button onclick="Ex10()">Verificar</button>
+
+            <p id="ex10resolucao">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 11</h2>
+            <input type="number" id="ex11a" placeholder="Primeiro número">
+            <input type="number" id="ex11b" placeholder="Segundo número">
+            <button onclick="Ex11()">Verificar</button>
+
+            <p id="ex11resolucao">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 12</h2>
+            <input type="number" id="ex12a" placeholder="Primeiro número">
+            <button onclick="Ex12()">Verificar</button>
+
+            <p id="ex12resolucao">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 13</h2>
+            <input type="number" id="val1" placeholder="Primeiro número">
+            <input type="number" id="val2" placeholder="Segundo número">
+            <input type="number" id="val3" placeholder="Terceiro número">
+            <button onclick="Ex13()">Verificar</button>
+
+            <p id="result13">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 14</h2>
+            <input type="text" id="sex" placeholder="Sexo">
+            <input type="number" id="alt" placeholder="Altura">
+            <button onclick="Ex14()">Verificar</button>
+
+            <p id="result14">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 15</h2>
+            <input type="text" id="user" placeholder="Usuário">
+            <input type="text" id="sen" placeholder="Senha">
+            <button onclick="Ex15()">Verificar</button>
+
+            <p id="result15">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 16</h2>
+            <input type="number" id="ex16_num1" placeholder="Primeiro número">
+            <input type="number" id="ex16_num2" placeholder="Segundo número">
+            <button onclick="Ex16()">Verificar</button>
+
+            <p id="result16">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 17</h2>
+            <select id="comb">
+                <option selected>Selecione o combustível</option>
+                <option value="A">Álcool</option>
+                <option value="G">Gasolina</option>
+            </select>
+            <input type="number" id="Litro" placeholder="Quantidade em litros">
+            <button onclick="Ex17()">Verificar</button>
+
+            <p id="result17">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 18</h2>
+            <input type="number" id="lad1" placeholder="Primeiro lado">
+            <input type="number" id="lad2" placeholder="Segundo lado">
+            <input type="number" id="lad3" placeholder="Terceiro lado">
+            <button onclick="Ex18()">Verificar</button>
+
+            <p id="result18">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 19</h2>
+            <input type="text" id="time1" placeholder="Primeiro time">
+            <input type="text" id="time2" placeholder="Segundo time">
+            <input type="number" id="gol1" placeholder="Número de gols do primeiro tipo">
+            <input type="number" id="gol2" placeholder="Número de gols do segundo tipo">
+            <button onclick="Ex19()">Verificar</button>
+
+            <p id="result19">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 20</h2>
+            <input type="text" id="desc" placeholder="Nome produto">
+            <input type="number" id="quant" placeholder="Quantidade de produtos">
+            <input type="number" id="prec" placeholder="Preço do produto">
+            <button onclick="Ex20()">Verificar</button>
+
+            <p id="result20">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 21</h2>
+            <input type="number" id="sal" placeholder="Salário fixo">
+            <input type="number" id="vend" placeholder="Valor das vendas efetuadas">
+            <button onclick="Ex21()">Verificar</button>
+
+            <p id="result21">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 22</h2>
+            <input type="text" id="corret1" placeholder="Nome do Corretor">
+            <input type="number" id="vend1" placeholder="Valor das vendas efetuadas">
+            <input type="text" id="corret2" placeholder="Nome do Corretor">
+            <input type="number" id="vend2" placeholder="Valor das vendas efetuadas">
+            <input type="text" id="corret3" placeholder="Nome do Corretor">
+            <input type="number" id="vend3" placeholder="Valor das vendas efetuadas">
+            <button onclick="Ex22()">Verificar</button>
+
+            <p id="result22">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 23</h2>
+            <input type="text" id="client23" placeholder="Nome do Cliente">
+            <input type="number" id="diaria" placeholder="Quantidade de diárias">
+            <button onclick="Ex23()">Verificar</button>
+
+            <p id="result23">Resultado: </p>
+        </section>
+
+        <section>
+            <h2>Exercício 24</h2>
+            <input type="number" id="ta" placeholder="Primeiro lado">
+            <input type="number" id="tb" placeholder="Segundo lado">
+            <input type="number" id="tc" placeholder="Terceiro lado">
+            <button onclick="Ex24()">Verificar</button>
+
+            <p id="result24">Resultado: </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desenvolvido por Nicole Olivo - 1º semestre de ADS</p><br>
+        <p>Profº Fernando - DIW 1</p>
+    </footer>
+</body>
+
+</html>
